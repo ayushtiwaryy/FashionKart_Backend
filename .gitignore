@@ -47,6 +47,7 @@ build/
 .env
 .env.*
 !.env.example
+.env.example
 
 # Local Spring configuration
 application-local.properties
