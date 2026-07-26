@@ -1,0 +1,88 @@
+# =========================
+# Maven
+# =========================
+target/
+
+# Keep target directories ignored
+**/target/
+
+# =========================
+# IntelliJ IDEA
+# =========================
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# =========================
+# Eclipse / STS
+# =========================
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+# =========================
+# NetBeans
+# =========================
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# Environment variables / Secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# Local Spring configuration
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Java compiled files
+# =========================
+*.class
+hs_err_pid*
+
+# =========================
+# Operating System files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.temp
+*.swp
+*~
+
+# =========================
+# Local uploads/generated data
+# =========================
+uploads/
+
+
